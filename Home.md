@@ -25,3 +25,16 @@ In the plugin's css file, add
   transform: scale(1.5);
 }
 ```
+
+## How to toggle sub menus by clicking the entire menu item instead of just the arrow on the right?
+
+https://www.youtube.com/watch?v=9j8dhuRUduM
+
+Add this CSS:
+
+```
+.sub-menu-toggle {
+	width: 100%;
+	text-align: right;
+}
+```
