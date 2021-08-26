@@ -38,3 +38,11 @@ Add this CSS:
 	text-align: right;
 }
 ```
+
+## How to change the breakpoint at which the menu collapses to a hamburger?
+
+Edit the plugin's assets/css/main.css file and change the width around L325.
+
+```
+@media only screen and (min-width: 960px) {
+```
